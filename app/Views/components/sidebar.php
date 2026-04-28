@@ -16,6 +16,9 @@
                 <span>Keranjang</span>
             </a>
         </li><!-- End Keranjang Nav --> 
+        <?php
+        if (session()->get('role') == 'admin') {
+        ?>
         
         <li class="nav-item">
             <a class="nav-link <?php echo (uri_string() == 'produk') ? "" : "collapsed" ?>" href="produk">
@@ -23,6 +26,17 @@
                 <span>Produk</span>
             </a>
         </li><!-- End Produk Nav --> 
+        <?php
+        }
+        ?>
+        <li class="nav-item">
+        <a class="nav-link <?= (uri_string() == 'profil') ? '' : 'collapsed' ?>" 
+        href="/profil">
+        <i class="bi bi-person"></i>
+        <span>Profile</span>
+        </a>
+        </li>
+        
     </ul>
 
 </aside><!-- End Sidebar-->
