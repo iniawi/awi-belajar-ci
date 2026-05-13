@@ -31,8 +31,8 @@ class AuthController extends BaseController
                     'username' => $dataUser['username'],
                     'role' => $dataUser['role'],
                     'isLoggedIn' => TRUE,
-                    'email'       => $dataUser['email'],       // ← tambah ini
-                    'waktu_login' => date('Y-m-d H:i:s'),      // ← tambah ini
+                    'email'       => $dataUser['email'],       
+                    'waktu_login' => date('Y-m-d H:i:s'),      
                     'status'      => 'Sudah Login',  
 
                 ]);
