@@ -41,3 +41,4 @@ Content-Type: application/json
 ### delete
 DELETE http://localhost:8080/api/products/7
 Authorization: Bearer my-secret-token
+
